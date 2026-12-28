@@ -6,7 +6,7 @@ Full-stack developer focused on building performant, maintainable web applicatio
 - **Frontend:** React, Vue.js, TypeScript, JavaScript, Inertia.js
 - **Databases:** PostgreSQL, SQLite, Redis
 - **Tools:** Docker, Podman, Git, Linux, Playwright, Pest, Pytest
-- 
+
 ## Projects
 
 | Project | Description | Stack | Status |
