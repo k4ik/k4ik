@@ -16,7 +16,7 @@ Full-stack developer focused on building performant, maintainable web applicatio
 | **Tacti** | Tactical planning and strategy management workspace for competitive Counter-Strike. | Laravel, Vue.js, Inertia, TypeScript | In Development |
 | [**DataPulse**](https://github.com/k4ik/datapulse) | Data collection and processing platform with REST APIs, imports, and automated processing. | Python, FastAPI, SQLAlchemy, PostgreSQL, Pytest | In Development |
 | [**Python Job Processing System**](https://github.com/k4ik/python-job-processing-system) | CLI-based job processing system featuring asynchronous queues, concurrent workers, job lifecycle management, and handler registration. | Python, asyncio, Pytest | Active |
-| **RepoScope** | GitHub analytics dashboard for exploring profiles, repositories, programming languages, and public activity. | React, TypeScript, GitHub REST API | In Development |
+| [**RepoScope**](https://github.com/k4ik/reposcope) | GitHub analytics dashboard for exploring profiles, repositories, programming languages, and public activity. | React, TypeScript, GitHub REST API | In Development |
 
 ## Currently Learning
 
