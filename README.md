@@ -1,5 +1,3 @@
-# Hey, I'm Kaik 👋
-
 Full-stack developer focused on building performant, maintainable web applications and backend systems. Primarily working with PHP, Laravel, Vue.js, React, and TypeScript, with additional experience in Python and FastAPI.
 
 ## Tech Stack
